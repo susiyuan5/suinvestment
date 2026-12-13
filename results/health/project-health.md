@@ -1,7 +1,7 @@
 # Project Health
 
 - Status: **HEALTHY**
-- Generated: `2026-12-12T06:45:41.063908+00:00`
+- Generated: `2026-12-13T05:22:46.387971+00:00`
 - Scope: operational data and workflow health only; this is not strategy validation or trading approval.
 
 ## Issues
@@ -10,8 +10,8 @@
 
 ## Historical Coverage
 
-- QQQ: 288 rows; latest `2026-12-04`; lag `8` days
-- SPY: 288 rows; latest `2026-12-04`; lag `8` days
+- QQQ: 289 rows; latest `2026-12-11`; lag `2` days
+- SPY: 289 rows; latest `2026-12-11`; lag `2` days
 
 ## Workflows
 
@@ -53,8 +53,8 @@
 ## Research Pipeline
 
 - DCA-L2 v2 valid: `True`
-- Schedule events: `287`
-- Executed trades: `5166`
+- Schedule events: `288`
+- Executed trades: `5184`
 - Scope: `research_only`
 
 ## Idea Engine
