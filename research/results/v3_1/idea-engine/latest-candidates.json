@@ -1,8 +1,8 @@
 {
   "schema_version": "idea-engine-v3.1",
   "methodology_version": "idea-engine-v3.1.1",
-  "generated_at": "2026-12-08T03:45:12.297240+00:00",
-  "as_of": "2026-12-08T03:45:12.297240+00:00",
+  "generated_at": "2026-12-15T11:38:25.692363+00:00",
+  "as_of": "2026-12-15T11:38:25.692363+00:00",
   "research_only": true,
   "status": "ready",
   "active_provider": "free_public_data",
@@ -24,7 +24,7 @@
   "scored_candidate_count": 75,
   "source_manifest": {
     "input": "direct_free_public_data",
-    "input_snapshot": "input-snapshots/2026-12-08-d9616bc1fb54.json",
+    "input_snapshot": "input-snapshots/2026-12-15-cb6bee92e603.json",
     "providers": [
       "SEC_EDGAR",
       "PUBLIC_PRICE"
@@ -57,8 +57,8 @@
   "funnel_summary": {
     "A_RESEARCH": 0,
     "BLOCKED": 0,
-    "B_WATCH": 6,
-    "C_SCREEN": 66,
+    "B_WATCH": 9,
+    "C_SCREEN": 63,
     "EXPOSURE_UNPROVEN": 0,
     "REJECTED": 0,
     "VALUATION_GATED": 3
@@ -66,582 +66,8 @@
   "candidates": [
     {
       "schema_version": "idea-engine-v3.1",
-      "ticker": "CMG",
-      "company_name": "CHIPOTLE MEXICAN GRILL INC",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "consumer_retail",
-      "industry": "consumer_retail",
-      "category_metadata": {
-        "category": "consumer_retail"
-      },
-      "listing_currency": "USD",
-      "market_cap": 48650937341.8808,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 55.875483,
-      "composite_score": 45.875483,
-      "leave_one_dimension_out_floor": 20.862496,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 81.166667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 0.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 9.401299,
-        "valuation": 5.0,
-        "demand_catalyst": 17.012988,
-        "expectations_confirmation": 16.015835,
-        "risk_liquidity_health": 8.445362
-      },
-      "family_scores": {
-        "financial_quality": 62.675327,
-        "valuation": 50.0,
-        "demand_catalyst": 68.05195,
-        "expectations_confirmation": 64.063339,
-        "risk_liquidity_health": 56.302413
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:1058090:0001058090-26-000104",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000104/cmg-20260930.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-29T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "7265e93b8bf00c075c724aa19b6b612d6d96561db773f14c89eaea0be495a7f7",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:1058090:2026-10-29",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058090.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-29T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "028078b363eaf01bced17540f10547b652262dadf22dcb77552184ab406f45c9",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:CMG:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/CMG?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "3283aa4b6a20addd18b410b4ce8bbc09bb1de161872a16d97bda4646b2e70fdb",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 5,
-        "required": 6,
-        "percent": 83.333333
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "WATCHLIST_ONLY",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-29",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "industry_cycle",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 83.333333,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 5,
-          "required": 6,
-          "percent": 83.333333
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "not-applicable"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 84.644477,
-        "oos_cost_adjusted_hit_rate": 0.46136678,
-        "calibration_bin": 5,
-        "mean_oos_net_relative_return": 0.00716336,
-        "oos_hit_rate_ci_high": 0.53146289,
-        "oos_samples": 1376,
-        "evidence_status": "positive_skew_unconfirmed",
-        "oos_hit_rate_ci_low": 0.40089827,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "TGT",
-      "company_name": "TARGET CORP",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "consumer_retail",
-      "industry": "consumer_retail",
-      "category_metadata": {
-        "category": "consumer_retail"
-      },
-      "listing_currency": "USD",
-      "market_cap": 80903675748.46358,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "B_WATCH",
-      "raw_score": 66.069251,
-      "composite_score": 56.069251,
-      "leave_one_dimension_out_floor": 23.069251,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 81.166667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 0.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 9.674415,
-        "valuation": 6.5,
-        "demand_catalyst": 25.0,
-        "expectations_confirmation": 14.429127,
-        "risk_liquidity_health": 10.465709
-      },
-      "family_scores": {
-        "financial_quality": 64.496098,
-        "valuation": 65.0,
-        "demand_catalyst": 100.0,
-        "expectations_confirmation": 57.71651,
-        "risk_liquidity_health": 69.771392
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:27419:0000027419-26-000053",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/27419/000002741926000053/tgt-20261031.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-11-25T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "ae0b7a063c810de1e1faea56cbf9724d6c73df81ccfb3fc07859bc73587a63e7",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:27419:2026-11-25",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027419.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-11-25T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "9b3e1a1e57b822f647661a50bc6010a05f5750bda009a1fab919fcdfa2bde7c2",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:TGT:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/TGT?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "ff40d382f0d17411efd965d6a84c20725e5e0e2d3a4f15adfb1bd7076df463cc",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 5,
-        "required": 6,
-        "percent": 83.333333
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "EARNINGS_REVIEW",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-11-25",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "industry_cycle",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 83.333333,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 5,
-          "required": 6,
-          "percent": 83.333333
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "not-applicable"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 81.91533,
-        "oos_cost_adjusted_hit_rate": 0.46136678,
-        "calibration_bin": 5,
-        "mean_oos_net_relative_return": 0.00716336,
-        "oos_hit_rate_ci_high": 0.53146289,
-        "oos_samples": 1376,
-        "evidence_status": "positive_skew_unconfirmed",
-        "oos_hit_rate_ci_low": 0.40089827,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "UPS",
-      "company_name": "UNITED PARCEL SERVICE INC",
+      "ticker": "GE",
+      "company_name": "GENERAL ELECTRIC CO",
       "exchange": "NYSE",
       "security_type": "stock",
       "adr": false,
@@ -651,19 +77,306 @@
         "category": "industrial_diversified"
       },
       "listing_currency": "USD",
-      "market_cap": 82865189452.8176,
+      "market_cap": 349686283759.32043,
       "liquidity_status": "verified",
       "benchmark_membership": [
         "QQQ",
         "SPY"
       ],
       "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
       "research_only": true,
       "status": "C_SCREEN",
-      "raw_score": 56.996981,
-      "composite_score": 46.996981,
-      "leave_one_dimension_out_floor": 23.302667,
+      "raw_score": 61.171428,
+      "composite_score": 41.171428,
+      "leave_one_dimension_out_floor": 11.457675,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 10.587503,
+        "valuation": 3.5,
+        "demand_catalyst": 21.713753,
+        "expectations_confirmation": 15.972249,
+        "risk_liquidity_health": 9.397923
+      },
+      "family_scores": {
+        "financial_quality": 70.583355,
+        "valuation": 35.0,
+        "demand_catalyst": 86.855011,
+        "expectations_confirmation": 63.888996,
+        "risk_liquidity_health": 62.652818
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:40545:0000040545-26-000064",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/40545/000004054526000064/ge-20260930.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-20T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "4f049ca3228437e17edeb30b65522d8a6b49362789b77b6a306f210dd30a251e",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:40545:2026-10-20",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-20T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "e726b2f14f283315ea6c9f743213d4d0521dc569ad3e05332263a5d07ea9d1aa",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:GE:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/GE?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "47e4d69ef84668e6f53f7efa93987a725d1146790961be544ed515dca6b02055",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-10-20",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.40468008,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.46809969,
+        "evidence_status": "positive_skew_unconfirmed",
+        "oos_hit_rate_ci_high": 0.53166257,
+        "calibration_bin": 5,
+        "mean_oos_net_relative_return": 0.0072607,
+        "oos_samples": 1382,
+        "oos_origin_dates": 80,
+        "timing_score": 82.471942
+      },
+      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "MCD",
+      "company_name": "MCDONALDS CORP",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "consumer_retail",
+      "industry": "consumer_retail",
+      "category_metadata": {
+        "category": "consumer_retail"
+      },
+      "listing_currency": "USD",
+      "market_cap": 202927221840.89722,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 58.037919,
+      "composite_score": 48.037919,
+      "leave_one_dimension_out_floor": 24.684146,
       "leave_one_source_out_floor": 0.0,
       "robust_score_raw": 0.0,
       "robust_score_ceiling": 67.0,
@@ -684,1459 +397,18 @@
         "liquidity_data": 2.0
       },
       "score_contributions": {
-        "financial_quality": 9.743846,
-        "valuation": 8.0,
-        "demand_catalyst": 15.694314,
-        "expectations_confirmation": 13.407526,
-        "risk_liquidity_health": 10.151295
-      },
-      "family_scores": {
-        "financial_quality": 64.958971,
-        "valuation": 80.0,
-        "demand_catalyst": 62.777257,
-        "expectations_confirmation": 53.630104,
-        "risk_liquidity_health": 67.675301
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:1090727:0001628280-26-070246",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1090727/000162828026070246/ups-20260930.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-11-04T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "cdd3f17d52bd3c2db4d80cc3b1bfa1edb43ec81f00e146b029f214c53c2cdd0e",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:1090727:2026-11-04",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090727.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-11-04T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "7160840ff09b0843ec4e5fce4eb2e8dfe2cdc943e4fbce3f6279368dc0bc7dbb",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:UPS:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/UPS?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "82febeac42192abfe0bb5a6e9c3184c23a9baa152e49140983537f269e6d5545",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 5,
-        "required": 6,
-        "percent": 83.333333
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "WATCHLIST_ONLY",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-11-04",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "industry_cycle",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 83.333333,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 5,
-          "required": 6,
-          "percent": 83.333333
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "not-applicable"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 79.868225,
-        "oos_cost_adjusted_hit_rate": 0.46136678,
-        "calibration_bin": 5,
-        "mean_oos_net_relative_return": 0.00716336,
-        "oos_hit_rate_ci_high": 0.53146289,
-        "oos_samples": 1376,
-        "evidence_status": "positive_skew_unconfirmed",
-        "oos_hit_rate_ci_low": 0.40089827,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "PG",
-      "company_name": "PROCTER & GAMBLE Co",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "defensive_healthcare",
-      "industry": "defensive_healthcare",
-      "category_metadata": {
-        "category": "defensive_healthcare"
-      },
-      "listing_currency": "USD",
-      "market_cap": 409714536090.7479,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 54.676831,
-      "composite_score": 34.676831,
-      "leave_one_dimension_out_floor": 11.782717,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 73.666667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 10.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 10.104909,
-        "valuation": 5.0,
-        "demand_catalyst": 14.894114,
-        "expectations_confirmation": 13.063653,
-        "risk_liquidity_health": 11.614154
-      },
-      "family_scores": {
-        "financial_quality": 67.366062,
-        "valuation": 50.0,
-        "demand_catalyst": 59.576456,
-        "expectations_confirmation": 52.254613,
-        "risk_liquidity_health": 77.427695
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:80424:0000080424-26-000256",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000256/pg-20260930.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-22T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "8f5203e84e6d3367482b34cdfa3cfd8db6e4650c6f0c8aa5ded12ad3b0a47367",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:80424:2026-10-22",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-22T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "8575ed9a22ff8acf1ea5852832fe483ecf4d769a2e36985ef3d8962f693b1bed",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:PG:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/PG?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "d88e568d7a6dffeab4a0f5debdf24deaa77a8c68e745fe00fc31b8888a13d47f",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 5,
-        "required": 6,
-        "percent": 83.333333
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "WATCHLIST_ONLY",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-22",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "industry_cycle",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 83.333333,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 5,
-          "required": 6,
-          "percent": 83.333333
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "not-applicable"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 79.185664,
-        "oos_cost_adjusted_hit_rate": 0.46136678,
-        "calibration_bin": 5,
-        "mean_oos_net_relative_return": 0.00716336,
-        "oos_hit_rate_ci_high": 0.53146289,
-        "oos_samples": 1376,
-        "evidence_status": "positive_skew_unconfirmed",
-        "oos_hit_rate_ci_low": 0.40089827,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "LMT",
-      "company_name": "LOCKHEED MARTIN CORP",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "industrial_diversified",
-      "industry": "industrial_diversified",
-      "category_metadata": {
-        "category": "industrial_diversified"
-      },
-      "listing_currency": "USD",
-      "market_cap": 141576957763.67188,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 54.138882,
-      "composite_score": 34.138882,
-      "leave_one_dimension_out_floor": 8.910938,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 73.666667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 10.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 9.117128,
-        "valuation": 5.0,
-        "demand_catalyst": 17.227944,
-        "expectations_confirmation": 13.01198,
-        "risk_liquidity_health": 9.78183
-      },
-      "family_scores": {
-        "financial_quality": 60.780851,
-        "valuation": 50.0,
-        "demand_catalyst": 68.911777,
-        "expectations_confirmation": 52.047922,
-        "risk_liquidity_health": 65.212199
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:936468:0001628280-26-066928",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066928/lmt-20260927.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-22T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "464dd569c7ae356c1f0d5f2ec4adbc302c36ddbc45f822f78cdc7ee00aaccdc3",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:936468:2026-10-22",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936468.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-22T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "e9ce6581a385461a97f193afd51db617239f5832e5c05c4863f13a7f8fb8ddaf",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:LMT:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/LMT?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "49e952829c6650d6705bbc62b6dc8620443a34e649593cb70dc53781d5b78ff7",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 5,
-        "required": 6,
-        "percent": 83.333333
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "WATCHLIST_ONLY",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-22",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "industry_cycle",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 83.333333,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 5,
-          "required": 6,
-          "percent": 83.333333
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "not-applicable"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 78.64464,
-        "oos_cost_adjusted_hit_rate": 0.46136678,
-        "calibration_bin": 5,
-        "mean_oos_net_relative_return": 0.00716336,
-        "oos_hit_rate_ci_high": 0.53146289,
-        "oos_samples": 1376,
-        "evidence_status": "positive_skew_unconfirmed",
-        "oos_hit_rate_ci_low": 0.40089827,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "TXN",
-      "company_name": "TEXAS INSTRUMENTS INC",
-      "exchange": "NASDAQ",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "semiconductors",
-      "industry": "semiconductors",
-      "category_metadata": {
-        "category": "semiconductors"
-      },
-      "listing_currency": "USD",
-      "market_cap": 250656333151.07544,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "CYCLICAL_RECOVERY",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "B_WATCH",
-      "raw_score": 67.872248,
-      "composite_score": 55.872248,
-      "leave_one_dimension_out_floor": 22.872248,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 100.0,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 82.0,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 0.0,
-        "contradiction": 0.0,
-        "staleness": 10.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 12.437339,
-        "valuation": 3.5,
-        "demand_catalyst": 25.0,
-        "expectations_confirmation": 11.586469,
-        "industry_cycle": 7.550973,
-        "risk_liquidity_health": 7.797467
-      },
-      "family_scores": {
-        "financial_quality": 82.915592,
-        "valuation": 35.0,
-        "demand_catalyst": 100.0,
-        "expectations_confirmation": 46.345878,
-        "industry_cycle": 75.509725,
-        "risk_liquidity_health": 51.983114
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:97476:0000097476-26-000169",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/97476/000009747626000169/txn-20260930.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-23T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "d098434785b750835bbeaa01ff8f55fb933cee9c40b17c09f86c18252296d854",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:97476:2026-10-23",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097476.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-23T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "d4760f9a7b669ef1d6c900e3d496f64296e87094baf7ffa3b279eb90ccd2dd64",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:TXN:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/TXN?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "64d1f523fd3e6dae166dd9110b7c5c130d24a73e75c0b6a4b020bb94d019952c",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 6,
-        "required": 6,
-        "percent": 100.0
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "EARNINGS_REVIEW",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-23",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 100.0,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 6,
-          "required": 6,
-          "percent": 100.0
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "deterministic-proxy-v1"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 23.752125,
-        "oos_cost_adjusted_hit_rate": 0.44359721,
-        "calibration_bin": 1,
-        "mean_oos_net_relative_return": -0.00533815,
-        "oos_hit_rate_ci_high": 0.52198384,
-        "oos_samples": 1526,
-        "evidence_status": "no_historical_edge",
-        "oos_hit_rate_ci_low": 0.36561017,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_NO_EDGE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "ASML",
-      "company_name": "ASML HOLDING NV",
-      "exchange": "NASDAQ",
-      "security_type": "adr",
-      "adr": true,
-      "sector": "semiconductors",
-      "industry": "semiconductors",
-      "category_metadata": {
-        "category": "semiconductors"
-      },
-      "listing_currency": "USD",
-      "market_cap": 513981414812.9059,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "CYCLICAL_RECOVERY",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 65.623737,
-      "composite_score": 53.623737,
-      "leave_one_dimension_out_floor": 20.764226,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 100.0,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 82.0,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 0.0,
-        "contradiction": 0.0,
-        "staleness": 10.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 11.332323,
-        "valuation": 3.5,
-        "demand_catalyst": 24.859511,
-        "expectations_confirmation": 12.894431,
-        "industry_cycle": 6.032926,
-        "risk_liquidity_health": 7.004547
-      },
-      "family_scores": {
-        "financial_quality": 75.548818,
-        "valuation": 35.0,
-        "demand_catalyst": 99.438044,
-        "expectations_confirmation": 51.577723,
-        "industry_cycle": 60.329258,
-        "risk_liquidity_health": 46.696981
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:937966:0001628280-26-065813",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 6-K",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-14T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "0afdf815443be8321f1746f8292f68564700e2d54027c9f6cee98c57223bf05e",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:937966:2026-10-14",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-14T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "77d2f324038ed48091e0f1ac6603a18e364feaa4ba7ca36467aae7fe707ffa6c",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:ASML:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/ASML?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "ad38e4906df568d91cde7cdbed1a901641384c2a4efa2b05f9f00aa051a23a55",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 6,
-        "required": 6,
-        "percent": 100.0
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "WATCHLIST_ONLY",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-14",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 100.0,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 6,
-          "required": 6,
-          "percent": 100.0
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "deterministic-proxy-v1"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 23.362444,
-        "oos_cost_adjusted_hit_rate": 0.44359721,
-        "calibration_bin": 1,
-        "mean_oos_net_relative_return": -0.00533815,
-        "oos_hit_rate_ci_high": 0.52198384,
-        "oos_samples": 1526,
-        "evidence_status": "no_historical_edge",
-        "oos_hit_rate_ci_low": 0.36561017,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_NO_EDGE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "AXP",
-      "company_name": "AMERICAN EXPRESS CO",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "financial_payments",
-      "industry": "financial_payments",
-      "category_metadata": {
-        "category": "financial_payments"
-      },
-      "listing_currency": "USD",
-      "market_cap": 206956525085.44922,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 62.605873,
-      "composite_score": 42.605873,
-      "leave_one_dimension_out_floor": 9.605873,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 73.666667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 10.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 8.880764,
+        "financial_quality": 11.111613,
         "valuation": 6.5,
-        "demand_catalyst": 25.0,
-        "expectations_confirmation": 11.578341,
-        "risk_liquidity_health": 10.646768
+        "demand_catalyst": 14.177323,
+        "expectations_confirmation": 15.353773,
+        "risk_liquidity_health": 10.895209
       },
       "family_scores": {
-        "financial_quality": 59.205092,
+        "financial_quality": 74.077423,
         "valuation": 65.0,
-        "demand_catalyst": 100.0,
-        "expectations_confirmation": 46.313364,
-        "risk_liquidity_health": 70.978454
+        "demand_catalyst": 56.709294,
+        "expectations_confirmation": 61.415092,
+        "risk_liquidity_health": 72.63473
       },
       "gates_passed": [
         "evidence_coverage",
@@ -2151,21 +423,21 @@
       ],
       "evidence": [
         {
-          "evidence_id": "sec:4962:0000004962-26-000409",
+          "evidence_id": "sec:63908:0000063908-26-000083",
           "source_family": "SEC",
           "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000409/axp-20260930.htm",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
           "document_type": "公开研究资料",
-          "published_at": "2026-10-23T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "published_at": "2026-11-06T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.9,
-          "content_hash": "d3bad0a9ca9314b25fad44d8bf7e698e43bcd995ffe8aef0d413bc483c30f518",
+          "content_hash": "5719a0eeda52d72450bb78dd9e770a439f5db1be6c7119c3640cf9d51eadac5d",
           "supports_or_contradicts": {
             "supports": [
               "financial_quality",
@@ -2174,25 +446,25 @@
             ],
             "contradicts": []
           },
-          "stale": true,
+          "stale": false,
           "lineage_group": "ISSUER_DISCLOSURE"
         },
         {
-          "evidence_id": "sec-companyfacts:4962:2026-10-23",
+          "evidence_id": "sec-companyfacts:63908:2026-11-06",
           "source_family": "SEC",
           "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004962.json",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json",
           "document_type": "公开研究资料",
-          "published_at": "2026-10-23T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "published_at": "2026-11-06T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.85,
-          "content_hash": "00c9a6acd01d6b8b0231079d0d09237e49f374c00592a7acde50e37ffeca7c3c",
+          "content_hash": "ff6f358f9bfe12efb00e3dbdea6871647065cfd4b1ce234d80c86dadc54a4d14",
           "supports_or_contradicts": {
             "supports": [
               "financial_quality",
@@ -2201,25 +473,25 @@
             ],
             "contradicts": []
           },
-          "stale": true,
+          "stale": false,
           "lineage_group": "ISSUER_DISCLOSURE"
         },
         {
-          "evidence_id": "yahoo-chart:AXP:2026-12-07",
+          "evidence_id": "yahoo-chart:MCD:2026-12-14",
           "source_family": "PUBLIC_PRICE",
           "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/AXP?events=history&interval=1d&period1=1762141512&period2=1796787912",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/MCD?events=history&interval=1d&period1=1762774705&period2=1797421105",
           "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.75,
-          "content_hash": "f447ef85df61cc0376779e6a20a9e7750f14bc633f5c74714859064a123fa614",
+          "content_hash": "8bd856cebc52cf2927ccbbf66d2a3b4e9d44f2e437955f16e6b50f6f9e8159e7",
           "supports_or_contradicts": {
             "supports": [
               "expectations_confirmation",
@@ -2289,8 +561,8 @@
       "data_quality": {
         "status": "limited_free_sources",
         "provider": "free_public_data",
-        "latest_filing": "2026-10-23",
-        "latest_price": "2026-12-07",
+        "latest_filing": "2026-11-06",
+        "latest_price": "2026-12-14",
         "missing_fields": [
           "analyst_consensus",
           "earnings_transcript",
@@ -2353,79 +625,77 @@
         "juglar_cycle": "not-applicable"
       },
       "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 23.159355,
-        "oos_cost_adjusted_hit_rate": 0.44359721,
-        "calibration_bin": 1,
-        "mean_oos_net_relative_return": -0.00533815,
-        "oos_hit_rate_ci_high": 0.52198384,
-        "oos_samples": 1526,
-        "evidence_status": "no_historical_edge",
-        "oos_hit_rate_ci_low": 0.36561017,
-        "as_of": "2026-12-07"
+        "oos_hit_rate_ci_low": 0.40468008,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.46809969,
+        "evidence_status": "positive_skew_unconfirmed",
+        "oos_hit_rate_ci_high": 0.53166257,
+        "calibration_bin": 5,
+        "mean_oos_net_relative_return": 0.0072607,
+        "oos_samples": 1382,
+        "oos_origin_dates": 80,
+        "timing_score": 81.520998
       },
-      "historical_screen_status": "HISTORICAL_NO_EDGE"
+      "historical_screen_status": "HISTORICAL_WATCH_CANDIDATE"
     },
     {
       "schema_version": "idea-engine-v3.1",
-      "ticker": "MU",
-      "company_name": "MICRON TECHNOLOGY INC",
+      "ticker": "AAPL",
+      "company_name": "Apple Inc.",
       "exchange": "NASDAQ",
       "security_type": "stock",
       "adr": false,
-      "sector": "semiconductors",
-      "industry": "semiconductors",
+      "sector": "core_technology",
+      "industry": "core_technology",
       "category_metadata": {
-        "category": "semiconductors"
+        "category": "core_technology"
       },
       "listing_currency": "USD",
-      "market_cap": 766953714477.5391,
+      "market_cap": 4834446796665.313,
       "liquidity_status": "verified",
       "benchmark_membership": [
         "QQQ",
         "SPY"
       ],
-      "research_type": "CYCLICAL_RECOVERY",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
       "research_only": true,
-      "status": "B_WATCH",
-      "raw_score": 68.137972,
-      "composite_score": 56.137972,
-      "leave_one_dimension_out_floor": 23.137972,
+      "status": "C_SCREEN",
+      "raw_score": 64.824373,
+      "composite_score": 54.824373,
+      "leave_one_dimension_out_floor": 21.824373,
       "leave_one_source_out_floor": 0.0,
       "robust_score_raw": 0.0,
       "robust_score_ceiling": 67.0,
       "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 100.0,
+      "evidence_coverage_score": 83.333333,
       "evidence_independence_score": 66.666667,
       "model_calibration_score": null,
-      "confidence_score": 82.0,
+      "confidence_score": 81.166667,
       "sector_percentile": null,
       "independent_lineages": [
         "ISSUER_DISCLOSURE",
         "MARKET_PRICE"
       ],
       "penalties": {
-        "missing": 0.0,
+        "missing": 8.0,
         "contradiction": 0.0,
-        "staleness": 10.0,
+        "staleness": 0.0,
         "liquidity_data": 2.0
       },
       "score_contributions": {
-        "financial_quality": 12.994242,
-        "valuation": 8.0,
+        "financial_quality": 11.018022,
+        "valuation": 5.0,
         "demand_catalyst": 25.0,
-        "expectations_confirmation": 11.888934,
-        "industry_cycle": 8.796013,
-        "risk_liquidity_health": 1.458784
+        "expectations_confirmation": 12.637254,
+        "risk_liquidity_health": 11.169096
       },
       "family_scores": {
-        "financial_quality": 86.628277,
-        "valuation": 80.0,
+        "financial_quality": 73.45348,
+        "valuation": 50.0,
         "demand_catalyst": 100.0,
-        "expectations_confirmation": 47.555734,
-        "industry_cycle": 87.960128,
-        "risk_liquidity_health": 9.725228
+        "expectations_confirmation": 50.549017,
+        "risk_liquidity_health": 74.460643
       },
       "gates_passed": [
         "evidence_coverage",
@@ -2440,309 +710,21 @@
       ],
       "evidence": [
         {
-          "evidence_id": "sec:723125:0000723125-26-000023",
+          "evidence_id": "sec:320193:0000320193-26-000026",
           "source_family": "SEC",
           "source_name": "SEC EDGAR 10-K",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-09T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.9,
-          "content_hash": "82d00a00d26b16ac41816184d5005e514d845bc9cf25c7d0bcc8fb0d19158189",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "sec-companyfacts:723125:2026-10-09",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-          "document_type": "公开研究资料",
-          "published_at": "2026-10-09T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.85,
-          "content_hash": "b2d698ccd112bea7bcbe465fa6e0ad5b03dbb03d3e39b912fe1de1536fc8b8b5",
-          "supports_or_contradicts": {
-            "supports": [
-              "financial_quality",
-              "valuation",
-              "demand_catalyst",
-              "industry_cycle"
-            ],
-            "contradicts": []
-          },
-          "stale": true,
-          "lineage_group": "ISSUER_DISCLOSURE"
-        },
-        {
-          "evidence_id": "yahoo-chart:MU:2026-12-07",
-          "source_family": "PUBLIC_PRICE",
-          "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?events=history&interval=1d&period1=1762141512&period2=1796787912",
-          "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
-          "claim": "公开数据直接生成的可追溯研究输入",
-          "metric": "",
-          "value": null,
-          "unit": "",
-          "period": "",
-          "confidence": 0.75,
-          "content_hash": "9a0a3225022e5d76e5cdc3fd224739c074df0f1278637887712e16c79828b0c3",
-          "supports_or_contradicts": {
-            "supports": [
-              "expectations_confirmation",
-              "risk_liquidity_health"
-            ],
-            "contradicts": []
-          },
-          "stale": false,
-          "lineage_group": "MARKET_PRICE"
-        }
-      ],
-      "score_dimension_coverage": {
-        "covered": 6,
-        "required": 6,
-        "percent": 100.0
-      },
-      "critical_evidence_coverage": {
-        "covered": 2,
-        "required": 5,
-        "percent": 40.0,
-        "available": [
-          "公司申报与财务数据",
-          "价格与成交量"
-        ],
-        "missing": [
-          "一致预期",
-          "财报电话会",
-          "事件催化"
-        ]
-      },
-      "independent_evidence": {
-        "count": 2,
-        "target": 3,
-        "percent": 66.666667,
-        "lineages": [
-          "ISSUER_DISCLOSURE",
-          "MARKET_PRICE"
-        ]
-      },
-      "why_now": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
-      "exposure_proof": [],
-      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
-      "first_rejection": "收入或经营利润同比转负",
-      "research_limitations": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "thesis_kill_risks": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "what_makes_investable": [
-        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
-        "后续补齐一致预期或公司事件证据"
-      ],
-      "what_kills_thesis": [
-        "收入或经营利润同比转负",
-        "相对 QQQ 趋势恶化且回撤扩大"
-      ],
-      "next_workflow": "EARNINGS_REVIEW",
-      "data_quality": {
-        "status": "limited_free_sources",
-        "provider": "free_public_data",
-        "latest_filing": "2026-10-09",
-        "latest_price": "2026-12-07",
-        "missing_fields": [
-          "analyst_consensus",
-          "earnings_transcript",
-          "news_catalyst"
-        ],
-        "gates_failed": [
-          "free_source_scope_limited",
-          "missing_evidence_fields",
-          "model_not_calibrated",
-          "no_consensus_estimates"
-        ],
-        "reliability_labels": {
-          "data_completeness": 100.0,
-          "evidence_independence": 66.666667,
-          "model_calibration": null
-        },
-        "score_dimension_coverage": {
-          "covered": 6,
-          "required": 6,
-          "percent": 100.0
-        },
-        "critical_evidence_coverage": {
-          "covered": 2,
-          "required": 5,
-          "percent": 40.0,
-          "available": [
-            "公司申报与财务数据",
-            "价格与成交量"
-          ],
-          "missing": [
-            "一致预期",
-            "财报电话会",
-            "事件催化"
-          ]
-        },
-        "independent_evidence": {
-          "count": 2,
-          "target": 3,
-          "percent": 66.666667,
-          "lineages": [
-            "ISSUER_DISCLOSURE",
-            "MARKET_PRICE"
-          ]
-        }
-      },
-      "portfolio_fit_status": "UNKNOWN",
-      "portfolio_relation": {
-        "computed_in_browser": true,
-        "direct_position": false,
-        "watchlist": false
-      },
-      "catalysts": [],
-      "method_versions": {
-        "v3_1": "idea-engine-v3.1.1",
-        "sec_edgar": "submissions-companyfacts-v1",
-        "price_confirmation": "yahoo-chart-v1",
-        "anthropic_screen": "reference-v1",
-        "serenity_alpha": "deterministic-proxy-v1",
-        "juglar_cycle": "deterministic-proxy-v1"
-      },
-      "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 23.158874,
-        "oos_cost_adjusted_hit_rate": 0.44359721,
-        "calibration_bin": 1,
-        "mean_oos_net_relative_return": -0.00533815,
-        "oos_hit_rate_ci_high": 0.52198384,
-        "oos_samples": 1526,
-        "evidence_status": "no_historical_edge",
-        "oos_hit_rate_ci_low": 0.36561017,
-        "as_of": "2026-12-07"
-      },
-      "historical_screen_status": "HISTORICAL_NO_EDGE"
-    },
-    {
-      "schema_version": "idea-engine-v3.1",
-      "ticker": "ETN",
-      "company_name": "Eaton Corp plc",
-      "exchange": "NYSE",
-      "security_type": "stock",
-      "adr": false,
-      "sector": "industrial_diversified",
-      "industry": "industrial_diversified",
-      "category_metadata": {
-        "category": "industrial_diversified"
-      },
-      "listing_currency": "USD",
-      "market_cap": 127509581680.29785,
-      "liquidity_status": "verified",
-      "benchmark_membership": [
-        "QQQ",
-        "SPY"
-      ],
-      "research_type": "QUALITY_COMPOUNDER",
-      "as_of": "2026-12-08T03:45:12.297240+00:00",
-      "research_only": true,
-      "status": "C_SCREEN",
-      "raw_score": 62.069625,
-      "composite_score": 52.069625,
-      "leave_one_dimension_out_floor": 19.069625,
-      "leave_one_source_out_floor": 0.0,
-      "robust_score_raw": 0.0,
-      "robust_score_ceiling": 67.0,
-      "robust_score_normalized": 0.0,
-      "evidence_coverage_score": 83.333333,
-      "evidence_independence_score": 66.666667,
-      "model_calibration_score": null,
-      "confidence_score": 81.166667,
-      "sector_percentile": null,
-      "independent_lineages": [
-        "ISSUER_DISCLOSURE",
-        "MARKET_PRICE"
-      ],
-      "penalties": {
-        "missing": 8.0,
-        "contradiction": 0.0,
-        "staleness": 0.0,
-        "liquidity_data": 2.0
-      },
-      "score_contributions": {
-        "financial_quality": 11.709176,
-        "valuation": 5.0,
-        "demand_catalyst": 25.0,
-        "expectations_confirmation": 12.547754,
-        "risk_liquidity_health": 7.812695
-      },
-      "family_scores": {
-        "financial_quality": 78.061175,
-        "valuation": 50.0,
-        "demand_catalyst": 100.0,
-        "expectations_confirmation": 50.191015,
-        "risk_liquidity_health": 52.084636
-      },
-      "gates_passed": [
-        "evidence_coverage",
-        "confidence",
-        "evidence_independence"
-      ],
-      "gates_failed": [
-        "free_source_scope_limited",
-        "missing_evidence_fields",
-        "model_not_calibrated",
-        "no_consensus_estimates"
-      ],
-      "evidence": [
-        {
-          "evidence_id": "sec:1551182:0001551182-26-000040",
-          "source_family": "SEC",
-          "source_name": "SEC EDGAR 10-Q",
-          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1551182/000155118226000040/etn-20260930.htm",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
           "document_type": "公开研究资料",
           "published_at": "2026-11-03T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.9,
-          "content_hash": "7d38561755ab31f760cc16dcf70ef03bb8cdedec0994d9aeaa1e65343186fc11",
+          "content_hash": "11ad8e520c2fcb5aefa8cabc5541127a42fb955c0d731382754603d32b93e6c5",
           "supports_or_contradicts": {
             "supports": [
               "financial_quality",
@@ -2755,21 +737,21 @@
           "lineage_group": "ISSUER_DISCLOSURE"
         },
         {
-          "evidence_id": "sec-companyfacts:1551182:2026-11-03",
+          "evidence_id": "sec-companyfacts:320193:2026-11-03",
           "source_family": "SEC",
           "source_name": "SEC EDGAR companyfacts",
-          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
           "document_type": "公开研究资料",
           "published_at": "2026-11-03T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.85,
-          "content_hash": "9b18cba6cb89cdfbf8744333454da83a05de0479d90f6ba4cfbb6ab205808ff6",
+          "content_hash": "1ce5eca2ffb0472c6a7a45ec1f107108dabf67ed5520af70a55333bb1c9195df",
           "supports_or_contradicts": {
             "supports": [
               "financial_quality",
@@ -2782,21 +764,21 @@
           "lineage_group": "ISSUER_DISCLOSURE"
         },
         {
-          "evidence_id": "yahoo-chart:ETN:2026-12-07",
+          "evidence_id": "yahoo-chart:AAPL:2026-12-14",
           "source_family": "PUBLIC_PRICE",
           "source_name": "Yahoo Finance chart",
-          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/ETN?events=history&interval=1d&period1=1762141512&period2=1796787912",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?events=history&interval=1d&period1=1762774705&period2=1797421105",
           "document_type": "公开研究资料",
-          "published_at": "2026-12-07T00:00:00+00:00",
-          "accessed_at": "2026-12-08T03:45:12.297240+00:00",
-          "as_of": "2026-12-08T03:45:12.297240+00:00",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
           "claim": "公开数据直接生成的可追溯研究输入",
           "metric": "",
           "value": null,
           "unit": "",
           "period": "",
           "confidence": 0.75,
-          "content_hash": "76a024d50f93555d2a90378e733d9cf69214eeb2b8592da69d29cfcb620c0c42",
+          "content_hash": "ccdd3021b59e05e74d389130d8d5375bba46a8086010d213a13d477fa0ea94ea",
           "supports_or_contradicts": {
             "supports": [
               "expectations_confirmation",
@@ -2867,7 +849,7 @@
         "status": "limited_free_sources",
         "provider": "free_public_data",
         "latest_filing": "2026-11-03",
-        "latest_price": "2026-12-07",
+        "latest_price": "2026-12-14",
         "missing_fields": [
           "analyst_consensus",
           "earnings_transcript",
@@ -2930,16 +912,2025 @@
         "juglar_cycle": "not-applicable"
       },
       "historical_oos_reference": {
-        "oos_origin_dates": 79,
-        "timing_score": 22.171996,
-        "oos_cost_adjusted_hit_rate": 0.44359721,
-        "calibration_bin": 1,
-        "mean_oos_net_relative_return": -0.00533815,
-        "oos_hit_rate_ci_high": 0.52198384,
-        "oos_samples": 1526,
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
         "evidence_status": "no_historical_edge",
-        "oos_hit_rate_ci_low": 0.36561017,
-        "as_of": "2026-12-07"
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 25.004781
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "ORCL",
+      "company_name": "ORACLE CORP",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "core_technology",
+      "industry": "core_technology",
+      "category_metadata": {
+        "category": "core_technology"
+      },
+      "listing_currency": "USD",
+      "market_cap": 298166395385.7422,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 65.955204,
+      "composite_score": 45.955204,
+      "leave_one_dimension_out_floor": 12.955204,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 13.5,
+        "valuation": 6.5,
+        "demand_catalyst": 25.0,
+        "expectations_confirmation": 16.534549,
+        "risk_liquidity_health": 4.420656
+      },
+      "family_scores": {
+        "financial_quality": 90.0,
+        "valuation": 65.0,
+        "demand_catalyst": 100.0,
+        "expectations_confirmation": 66.138195,
+        "risk_liquidity_health": 29.471038
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:1341439:0001193125-26-389274",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-09-11T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "41669a1aac04d00de29ee219907a7dd3dcf7815af1a4cfdd8e04953b5b2aaa8e",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:1341439:2026-09-11",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-09-11T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "e368fa24337fbd43cdb25a3982457ac5b0d78b6257c822a63fd04f7c0a5fe293",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:ORCL:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "5096f65325657b686fd163c0823d68942c82587ff3cd3f85c370796c92f3b22c",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-09-11",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 25.0
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "NEE",
+      "company_name": "NEXTERA ENERGY INC",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "utilities_real_assets",
+      "industry": "utilities_real_assets",
+      "category_metadata": {
+        "category": "utilities_real_assets"
+      },
+      "listing_currency": "USD",
+      "market_cap": 167383797454.83398,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 60.875428,
+      "composite_score": 40.875428,
+      "leave_one_dimension_out_floor": 12.80881,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 10.978107,
+        "valuation": 6.5,
+        "demand_catalyst": 20.066617,
+        "expectations_confirmation": 12.073667,
+        "risk_liquidity_health": 11.257036
+      },
+      "family_scores": {
+        "financial_quality": 73.187377,
+        "valuation": 65.0,
+        "demand_catalyst": 80.26647,
+        "expectations_confirmation": 48.294669,
+        "risk_liquidity_health": 75.046908
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:753308:0000753308-26-000081",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000081/nee-20260930.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "97c2c7f428aee334e61b1c5b98a66e054c489335fce9612b9c490d9a97f65627",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:753308:2026-10-21",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000753308.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "2745798b14d9dc90db0b266dd2c5e7258a6f0279c69f11abe6052c7870e9e2fe",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:NEE:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/NEE?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "ac1b9a9ca358e24c50d6174a632a6b27df8e8802e2a557f96ec62b9365b8f33e",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-10-21",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 24.971668
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "MELI",
+      "company_name": "MERCADOLIBRE INC",
+      "exchange": "NASDAQ",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "international",
+      "industry": "international",
+      "category_metadata": {
+        "category": "international"
+      },
+      "listing_currency": "USD",
+      "market_cap": 72192246048.0,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 61.206536,
+      "composite_score": 51.206536,
+      "leave_one_dimension_out_floor": 18.206536,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 81.166667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 0.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 9.936259,
+        "valuation": 5.0,
+        "demand_catalyst": 25.0,
+        "expectations_confirmation": 13.389043,
+        "risk_liquidity_health": 7.881234
+      },
+      "family_scores": {
+        "financial_quality": 66.241727,
+        "valuation": 50.0,
+        "demand_catalyst": 100.0,
+        "expectations_confirmation": 53.556172,
+        "risk_liquidity_health": 52.54156
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:1099590:0001099590-26-000029",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/1099590/000109959026000029/meli-20260930.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-11-05T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "969185d4a003ba8c1a459cd12bf32a420a0f655081d2c2a873dfa340ba41e84a",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:1099590:2026-11-05",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099590.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-11-05T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "38d61287375c5b919b1d1f7d93bf5c2d85dda429c1cd1ee656d86c88b3c0b81a",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:MELI:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/MELI?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "c333f4c0ad7ee8f54d20a4a7831a20e5ebf322043cfb8ffd1bc44ab2ce73a1d1",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-11-05",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 24.312622
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "NKE",
+      "company_name": "NIKE, Inc.",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "consumer_retail",
+      "industry": "consumer_retail",
+      "category_metadata": {
+        "category": "consumer_retail"
+      },
+      "listing_currency": "USD",
+      "market_cap": 29526737243.828884,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 46.196416,
+      "composite_score": 26.196416,
+      "leave_one_dimension_out_floor": 6.360124,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 8.351109,
+        "valuation": 8.0,
+        "demand_catalyst": 10.120734,
+        "expectations_confirmation": 11.836292,
+        "risk_liquidity_health": 7.888281
+      },
+      "family_scores": {
+        "financial_quality": 55.674062,
+        "valuation": 80.0,
+        "demand_catalyst": 40.482935,
+        "expectations_confirmation": 47.345169,
+        "risk_liquidity_health": 52.588537
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:320187:0000320187-26-000193",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000193/nke-20260831.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-02T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "64ab531d657b84d71d8d0d5209bd8abe537802203610df9e4f158b7790e642f3",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:320187:2026-10-02",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-02T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "09f0af23c204c205b01f1004d893a2a6e1b8a4771def40a6cd7b7a9249029756",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:NKE:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/NKE?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "ca952687d82a3aca658b37dc7036d4f85f455562b72cd11710952cf316ee6dc0",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-10-02",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 24.081353
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "TMO",
+      "company_name": "THERMO FISHER SCIENTIFIC INC.",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "defensive_healthcare",
+      "industry": "defensive_healthcare",
+      "category_metadata": {
+        "category": "defensive_healthcare"
+      },
+      "listing_currency": "USD",
+      "market_cap": 249131169911.99854,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 57.441941,
+      "composite_score": 37.441941,
+      "leave_one_dimension_out_floor": 9.434202,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 10.811015,
+        "valuation": 5.0,
+        "demand_catalyst": 20.007739,
+        "expectations_confirmation": 11.933297,
+        "risk_liquidity_health": 9.68989
+      },
+      "family_scores": {
+        "financial_quality": 72.073436,
+        "valuation": 50.0,
+        "demand_catalyst": 80.030956,
+        "expectations_confirmation": 47.733187,
+        "risk_liquidity_health": 64.599264
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:97745:0000097745-26-000179",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000179/tmo-20260926.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-30T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "dc064312412dcef8677d0946ccb71df09f5b8f8d5621586c876958672fc540de",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:97745:2026-10-30",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-30T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "1a5b9f322c6a5d70fa9b14ddc26126eb43d04004f7f76756581ebb287c02b926",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:TMO:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/TMO?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "9da050937a993d15673ef4ed14047302c84373722d2bd9d6d379a4e170420e77",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-10-30",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 23.916197
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "MRK",
+      "company_name": "Merck & Co., Inc.",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "defensive_healthcare",
+      "industry": "defensive_healthcare",
+      "category_metadata": {
+        "category": "defensive_healthcare"
+      },
+      "listing_currency": "USD",
+      "market_cap": 342644511717.119,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 54.069354,
+      "composite_score": 44.069354,
+      "leave_one_dimension_out_floor": 20.993815,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 81.166667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 0.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 9.70242,
+        "valuation": 6.5,
+        "demand_catalyst": 15.075538,
+        "expectations_confirmation": 12.249153,
+        "risk_liquidity_health": 10.542243
+      },
+      "family_scores": {
+        "financial_quality": 64.682797,
+        "valuation": 65.0,
+        "demand_catalyst": 60.302153,
+        "expectations_confirmation": 48.996612,
+        "risk_liquidity_health": 70.281619
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:310158:0000310158-26-000248",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000248/mrk-20260930.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-11-04T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "54f53db600bafa40f4a7cff3b85161dc724f663abfdb20957b31595c0174e503",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:310158:2026-11-04",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-11-04T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "1977a22a8c0a6dd4573058909c4f35d412de7fde243788171cf5704a8d2b2784",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:MRK:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRK?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "9d9ffbe4d73e359922b12ad2e23dc3aed9e336e54769e2c4badeed1111356f4a",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-11-04",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 23.889592
+      },
+      "historical_screen_status": "HISTORICAL_NO_EDGE"
+    },
+    {
+      "schema_version": "idea-engine-v3.1",
+      "ticker": "JNJ",
+      "company_name": "JOHNSON & JOHNSON",
+      "exchange": "NYSE",
+      "security_type": "stock",
+      "adr": false,
+      "sector": "defensive_healthcare",
+      "industry": "defensive_healthcare",
+      "category_metadata": {
+        "category": "defensive_healthcare"
+      },
+      "listing_currency": "USD",
+      "market_cap": 624793327007.9182,
+      "liquidity_status": "verified",
+      "benchmark_membership": [
+        "QQQ",
+        "SPY"
+      ],
+      "research_type": "QUALITY_COMPOUNDER",
+      "as_of": "2026-12-15T11:38:25.692363+00:00",
+      "research_only": true,
+      "status": "C_SCREEN",
+      "raw_score": 56.857012,
+      "composite_score": 36.857012,
+      "leave_one_dimension_out_floor": 12.666815,
+      "leave_one_source_out_floor": 0.0,
+      "robust_score_raw": 0.0,
+      "robust_score_ceiling": 67.0,
+      "robust_score_normalized": 0.0,
+      "evidence_coverage_score": 83.333333,
+      "evidence_independence_score": 66.666667,
+      "model_calibration_score": null,
+      "confidence_score": 73.666667,
+      "sector_percentile": null,
+      "independent_lineages": [
+        "ISSUER_DISCLOSURE",
+        "MARKET_PRICE"
+      ],
+      "penalties": {
+        "missing": 8.0,
+        "contradiction": 0.0,
+        "staleness": 10.0,
+        "liquidity_data": 2.0
+      },
+      "score_contributions": {
+        "financial_quality": 10.093868,
+        "valuation": 6.5,
+        "demand_catalyst": 16.190197,
+        "expectations_confirmation": 12.31982,
+        "risk_liquidity_health": 11.753127
+      },
+      "family_scores": {
+        "financial_quality": 67.292452,
+        "valuation": 65.0,
+        "demand_catalyst": 64.760789,
+        "expectations_confirmation": 49.27928,
+        "risk_liquidity_health": 78.354178
+      },
+      "gates_passed": [
+        "evidence_coverage",
+        "confidence",
+        "evidence_independence"
+      ],
+      "gates_failed": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "evidence": [
+        {
+          "evidence_id": "sec:200406:0000200406-26-000197",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR 10-Q",
+          "canonical_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000197/jnj-20260927.htm",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.9,
+          "content_hash": "34a2b587a4824eeb77d85c5e63a1960dc1b0aec5d93408dc27e7005024f9e515",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "sec-companyfacts:200406:2026-10-21",
+          "source_family": "SEC",
+          "source_name": "SEC EDGAR companyfacts",
+          "canonical_url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json",
+          "document_type": "公开研究资料",
+          "published_at": "2026-10-21T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.85,
+          "content_hash": "e2d29eeadced18ca8b88f44f702e4f6145172a55311aebcd6059689bfe5a08d5",
+          "supports_or_contradicts": {
+            "supports": [
+              "financial_quality",
+              "valuation",
+              "demand_catalyst"
+            ],
+            "contradicts": []
+          },
+          "stale": true,
+          "lineage_group": "ISSUER_DISCLOSURE"
+        },
+        {
+          "evidence_id": "yahoo-chart:JNJ:2026-12-14",
+          "source_family": "PUBLIC_PRICE",
+          "source_name": "Yahoo Finance chart",
+          "canonical_url": "https://query1.finance.yahoo.com/v8/finance/chart/JNJ?events=history&interval=1d&period1=1762774705&period2=1797421105",
+          "document_type": "公开研究资料",
+          "published_at": "2026-12-14T00:00:00+00:00",
+          "accessed_at": "2026-12-15T11:38:25.692363+00:00",
+          "as_of": "2026-12-15T11:38:25.692363+00:00",
+          "claim": "公开数据直接生成的可追溯研究输入",
+          "metric": "",
+          "value": null,
+          "unit": "",
+          "period": "",
+          "confidence": 0.75,
+          "content_hash": "5a358feee668f1076321213086832b4e96a8c50ed61cb7f91c3c2807a93595b6",
+          "supports_or_contradicts": {
+            "supports": [
+              "expectations_confirmation",
+              "risk_liquidity_health"
+            ],
+            "contradicts": []
+          },
+          "stale": false,
+          "lineage_group": "MARKET_PRICE"
+        }
+      ],
+      "score_dimension_coverage": {
+        "covered": 5,
+        "required": 6,
+        "percent": 83.333333
+      },
+      "critical_evidence_coverage": {
+        "covered": 2,
+        "required": 5,
+        "percent": 40.0,
+        "available": [
+          "公司申报与财务数据",
+          "价格与成交量"
+        ],
+        "missing": [
+          "一致预期",
+          "财报电话会",
+          "事件催化"
+        ]
+      },
+      "independent_evidence": {
+        "count": 2,
+        "target": 3,
+        "percent": 66.666667,
+        "lineages": [
+          "ISSUER_DISCLOSURE",
+          "MARKET_PRICE"
+        ]
+      },
+      "why_now": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "variant_wedge": "尚未获得一致预期证据，当前仅能作为研究优先级候选。",
+      "exposure_proof": [],
+      "expectations_risk": "缺少免费、可审计的一致预期与持仓拥挤度数据。",
+      "first_rejection": "收入或经营利润同比转负",
+      "research_limitations": [
+        "free_source_scope_limited",
+        "missing_evidence_fields",
+        "model_not_calibrated",
+        "no_consensus_estimates"
+      ],
+      "thesis_kill_risks": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "what_makes_investable": [
+        "SEC 财务质量与相对 QQQ 趋势继续同步改善",
+        "后续补齐一致预期或公司事件证据"
+      ],
+      "what_kills_thesis": [
+        "收入或经营利润同比转负",
+        "相对 QQQ 趋势恶化且回撤扩大"
+      ],
+      "next_workflow": "WATCHLIST_ONLY",
+      "data_quality": {
+        "status": "limited_free_sources",
+        "provider": "free_public_data",
+        "latest_filing": "2026-10-21",
+        "latest_price": "2026-12-14",
+        "missing_fields": [
+          "analyst_consensus",
+          "earnings_transcript",
+          "industry_cycle",
+          "news_catalyst"
+        ],
+        "gates_failed": [
+          "free_source_scope_limited",
+          "missing_evidence_fields",
+          "model_not_calibrated",
+          "no_consensus_estimates"
+        ],
+        "reliability_labels": {
+          "data_completeness": 83.333333,
+          "evidence_independence": 66.666667,
+          "model_calibration": null
+        },
+        "score_dimension_coverage": {
+          "covered": 5,
+          "required": 6,
+          "percent": 83.333333
+        },
+        "critical_evidence_coverage": {
+          "covered": 2,
+          "required": 5,
+          "percent": 40.0,
+          "available": [
+            "公司申报与财务数据",
+            "价格与成交量"
+          ],
+          "missing": [
+            "一致预期",
+            "财报电话会",
+            "事件催化"
+          ]
+        },
+        "independent_evidence": {
+          "count": 2,
+          "target": 3,
+          "percent": 66.666667,
+          "lineages": [
+            "ISSUER_DISCLOSURE",
+            "MARKET_PRICE"
+          ]
+        }
+      },
+      "portfolio_fit_status": "UNKNOWN",
+      "portfolio_relation": {
+        "computed_in_browser": true,
+        "direct_position": false,
+        "watchlist": false
+      },
+      "catalysts": [],
+      "method_versions": {
+        "v3_1": "idea-engine-v3.1.1",
+        "sec_edgar": "submissions-companyfacts-v1",
+        "price_confirmation": "yahoo-chart-v1",
+        "anthropic_screen": "reference-v1",
+        "serenity_alpha": "deterministic-proxy-v1",
+        "juglar_cycle": "not-applicable"
+      },
+      "historical_oos_reference": {
+        "oos_hit_rate_ci_low": 0.36671481,
+        "as_of": "2026-12-14",
+        "oos_cost_adjusted_hit_rate": 0.43952284,
+        "evidence_status": "no_historical_edge",
+        "oos_hit_rate_ci_high": 0.52381689,
+        "calibration_bin": 1,
+        "mean_oos_net_relative_return": -0.00593457,
+        "oos_samples": 1543,
+        "oos_origin_dates": 80,
+        "timing_score": 23.752008
       },
       "historical_screen_status": "HISTORICAL_NO_EDGE"
     }
@@ -2952,7 +2943,7 @@
       "asset_type": "stock",
       "is_us_listed": true,
       "market_cap_usd": 0.0,
-      "average_dollar_volume_20d_usd": 9201811032.276001,
+      "average_dollar_volume_20d_usd": 9622149588.34076,
       "rejection_reasons": [
         "market_cap_below_minimum"
       ]
@@ -2963,8 +2954,8 @@
       "exchange": "NYSE",
       "asset_type": "stock",
       "is_us_listed": true,
-      "market_cap_usd": 280706177.0599365,
-      "average_dollar_volume_20d_usd": 821425770.7093811,
+      "market_cap_usd": 283428127.74658203,
+      "average_dollar_volume_20d_usd": 809623072.504425,
       "rejection_reasons": [
         "market_cap_below_minimum"
       ]
@@ -2976,7 +2967,7 @@
       "asset_type": "adr",
       "is_us_listed": true,
       "market_cap_usd": 0.0,
-      "average_dollar_volume_20d_usd": 467993123.2752037,
+      "average_dollar_volume_20d_usd": 462636167.5920677,
       "rejection_reasons": [
         "market_cap_below_minimum"
       ]
@@ -2991,6 +2982,6 @@
     "历史永久 OOS 用于当前研究排序；Shadow 仅用于向前监测，不阻断历史候选展示。",
     "历史回填仍存在幸存者偏差，历史命中率和收益不能解释为未来上涨概率。"
   ],
-  "input_hash": "d9616bc1fb54cc7b190e27104f5cdccedcea7b618bfb1e533b39ecf9ea197ffb",
+  "input_hash": "cb6bee92e6030debb145c83ad973db69d022c75b0e8699f81da2853fe6770d5d",
   "shadow_status": "not_mature"
 }
