@@ -1,7 +1,7 @@
 # Project Health
 
 - Status: **HEALTHY**
-- Generated: `2026-12-15T10:59:24.375314+00:00`
+- Generated: `2026-12-16T06:47:36.537719+00:00`
 - Scope: operational data and workflow health only; this is not strategy validation or trading approval.
 
 ## Issues
@@ -10,8 +10,8 @@
 
 ## Historical Coverage
 
-- QQQ: 289 rows; latest `2026-12-11`; lag `4` days
-- SPY: 289 rows; latest `2026-12-11`; lag `4` days
+- QQQ: 289 rows; latest `2026-12-11`; lag `5` days
+- SPY: 289 rows; latest `2026-12-11`; lag `5` days
 
 ## Workflows
 
@@ -62,7 +62,7 @@
 - Version: `idea-engine-v3.1`
 - Source: `v3.1-short-term`
 - Primary horizon: `4` weeks
-- Shadow observations: `11`
+- Shadow observations: `12`
 - Mature short-term outcomes: `0`
 - Human review gate: `False`
 - Scope: research only; never enters DCA or automatic trading.
@@ -70,9 +70,9 @@
 ## Historical OOS price-timing calibration
 
 - Status: `preliminary_no_reliable_edge`
-- As of: `2026-12-08`
-- Permanent OOS samples: `6557`
-- Independent weekly origins: `79`
+- As of: `2026-12-15`
+- Permanent OOS samples: `6640`
+- Independent weekly origins: `80`
 - Reliability gate: `False`
 - Scope: price/volume timing only; the composite score remains uncalibrated.
 
@@ -82,6 +82,6 @@
 - Style fusion: `global-style-fusion-v1.3`
 - Candidates / strategies: `10` / `30`
 - Status counts: `{'conditional_review': 0, 'manual_review_ready': 0, 'simulation_only': 0, 'waiting_trigger': 0, 'waiting_breakout': 0, 'waiting_pullback': 0, 'chase_blocked': 0, 'event_blocked': 0, 'invalidated': 0, 'blocked': 10}`
-- Historical OOS: `preliminary_no_reliable_edge` / samples `180` / passed models `[]`
+- Historical OOS: `preliminary_no_reliable_edge` / samples `185` / passed models `[]`
 - Shadow preliminary / formal review: `False` / `False`
 - Scope: research-only simulation; no orders or automatic trading.
