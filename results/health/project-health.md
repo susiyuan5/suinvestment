@@ -1,17 +1,17 @@
 # Project Health
 
-- Status: **HEALTHY**
-- Generated: `2026-12-21T21:51:07.366540+00:00`
+- Status: **WARNING**
+- Generated: `2026-12-22T20:01:29.490096+00:00`
 - Scope: operational data and workflow health only; this is not strategy validation or trading approval.
 
 ## Issues
 
-- `none`
+- `workflow_idea_engine_update_failure`
 
 ## Historical Coverage
 
-- QQQ: 290 rows; latest `2026-12-18`; lag `3` days
-- SPY: 290 rows; latest `2026-12-18`; lag `3` days
+- QQQ: 290 rows; latest `2026-12-18`; lag `4` days
+- SPY: 290 rows; latest `2026-12-18`; lag `4` days
 
 ## Workflows
 
@@ -20,7 +20,7 @@
 - quality_checks: `completed` / `success`
 - pages_smoke: `completed` / `success`
 - shadow_update: `completed` / `success`
-- idea_engine_update: `completed` / `success`
+- idea_engine_update: `completed` / `failure`
 
 ## Pending Automated Updates
 
