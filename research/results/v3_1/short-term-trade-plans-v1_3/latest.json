@@ -1,9 +1,9 @@
 {
   "schema_version": "short-term-trade-plan-v1.3",
   "methodology_version": "global-style-short-term-v1.3.1",
-  "generated_at": "2026-12-17T03:20:11.811836+00:00",
-  "as_of": "2026-12-17",
-  "price_as_of": "2026-12-17",
+  "generated_at": "2026-12-22T03:58:57.085961+00:00",
+  "as_of": "2026-12-22",
+  "price_as_of": "2026-12-22",
   "research_only": true,
   "no_trade": true,
   "benchmark": "QQQ",
@@ -64,62 +64,62 @@
     "errors": [],
     "coverage": {
       "GE": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "MCD": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "AAPL": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "ORCL": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "NEE": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "MELI": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "NKE": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "TMO": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "MRK": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "JNJ": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       },
       "QQQ": {
-        "rows": 346,
-        "latest_date": "2026-12-16",
+        "rows": 344,
+        "latest_date": "2026-12-21",
         "valid": true
       }
     },
-    "common_dates": 346
+    "common_dates": 344
   },
   "plans": [
     {
@@ -152,36 +152,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 320.20001220703125,
-              "required": "> 330.12"
+              "passed": true,
+              "current": 349.2200012207031,
+              "required": "> 333.32"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 330.1210021972656,
-              "required": "> 319.83"
+              "current": 333.3165023803711,
+              "required": "> 321.89"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 319.83160095214845,
-              "required": "> 324.35"
+              "current": 321.8930010986328,
+              "required": "> 324.51"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": true,
-              "current": 0.28280029296877274,
+              "current": 0.27600036621095114,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
               "passed": true,
-              "current": 0.008419539378441199,
+              "current": 0.01360836463036974,
               "required": "> 0"
             },
             {
@@ -195,53 +195,53 @@
               "code": "breakout_price",
               "label": "收盘突破参考价",
               "passed": false,
-              "current": 320.20001220703125,
-              "required": ">= 349.60"
+              "current": 349.2200012207031,
+              "required": ">= 349.63"
             },
             {
               "code": "breakout_volume",
               "label": "成交量确认",
-              "passed": true,
-              "current": 1.8463364342572168,
+              "passed": false,
+              "current": 1.174484248267698,
               "required": ">= 1.40x"
             },
             {
               "code": "relative_qqq_5_positive",
               "label": "5 日相对 QQQ 强度为正",
               "passed": false,
-              "current": -0.052323061686947,
+              "current": -0.04113456644863933,
               "required": "> 0"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "market_regime",
             "breakout_price",
+            "breakout_volume",
             "relative_qqq_5_positive",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 349.60320826939176,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 349.6277439662388,
             "entry_range": [
-              348.24356515066967,
-              351.8692801339286
+              348.1944937569754,
+              352.01649431501113
             ],
-            "chase_limit": 354.1353519984654,
-            "stop": 336.0067770821708,
+            "chase_limit": 354.4052446637835,
+            "stop": 335.2952418736049,
             "targets": [
-              369.99785505022317,
-              383.5942862374442
+              371.12649710518974,
+              385.4589991978237
             ],
-            "risk_per_share": 13.596431187220958,
+            "risk_per_share": 14.332502092633945,
             "model": "oneil_volume_breakout",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 349.60320826939176,
+            "trigger_price": 349.6277439662388,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -283,36 +283,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 320.20001220703125,
-              "required": "> 330.12"
+              "passed": true,
+              "current": 349.2200012207031,
+              "required": "> 333.32"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 330.1210021972656,
-              "required": "> 319.83"
+              "current": 333.3165023803711,
+              "required": "> 321.89"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 319.83160095214845,
-              "required": "> 324.35"
+              "current": 321.8930010986328,
+              "required": "> 324.51"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": true,
-              "current": 0.28280029296877274,
+              "current": 0.27600036621095114,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
               "passed": true,
-              "current": 0.008419539378441199,
+              "current": 0.01360836463036974,
               "required": "> 0"
             },
             {
@@ -325,62 +325,59 @@
             {
               "code": "pullback_touch",
               "label": "盘中回踩 SMA20 附近",
-              "passed": true,
-              "current": 320.0799865722656,
-              "required": "<= 336.72"
+              "passed": false,
+              "current": 340.0,
+              "required": "<= 339.98"
             },
             {
               "code": "pullback_reclaim",
               "label": "收盘重新站上 SMA20",
-              "passed": false,
-              "current": 320.20001220703125,
-              "required": ">= 330.12"
+              "passed": true,
+              "current": 349.2200012207031,
+              "required": ">= 333.32"
             },
             {
               "code": "pullback_confirmation",
               "label": "收盘高于前一日高点",
-              "passed": false,
-              "current": 320.20001220703125,
-              "required": "> 338.45"
+              "passed": true,
+              "current": 349.2200012207031,
+              "required": "> 339.89"
             },
             {
               "code": "pullback_volume",
               "label": "回踩成交量不过热",
-              "passed": false,
-              "current": 1.8463364342572168,
+              "passed": true,
+              "current": 1.174484248267698,
               "required": "<= 1.20x"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "market_regime",
-            "pullback_reclaim",
-            "pullback_confirmation",
-            "pullback_volume",
+            "pullback_touch",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 338.46001220703124,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 339.9000146484375,
             "entry_range": [
-              337.10036908830915,
-              340.7260840715681
+              338.4667644391741,
+              342.2887649972098
             ],
-            "chase_limit": 342.9921559361049,
-            "stop": 324.8635810198103,
+            "chase_limit": 344.67751534598216,
+            "stop": 325.56751255580355,
             "targets": [
-              358.85465898786265,
-              372.45109017508366
+              361.3987677873884,
+              375.73126988002235
             ],
-            "risk_per_share": 13.596431187220958,
+            "risk_per_share": 14.332502092633945,
             "model": "trend_pullback",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 338.46001220703124,
+            "trigger_price": 339.9000146484375,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -422,36 +419,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 320.20001220703125,
-              "required": "> 330.12"
+              "passed": true,
+              "current": 349.2200012207031,
+              "required": "> 333.32"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 330.1210021972656,
-              "required": "> 319.83"
+              "current": 333.3165023803711,
+              "required": "> 321.89"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 319.83160095214845,
-              "required": "> 324.35"
+              "current": 321.8930010986328,
+              "required": "> 324.51"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": true,
-              "current": 0.28280029296877274,
+              "current": 0.27600036621095114,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
               "passed": true,
-              "current": 0.008419539378441199,
+              "current": 0.01360836463036974,
               "required": "> 0"
             },
             {
@@ -464,77 +461,77 @@
             {
               "code": "vcp_range_contract",
               "label": "波动区间收缩",
-              "passed": true,
-              "current": 0.062020877008111534,
-              "required": "<= 0.0940"
+              "passed": false,
+              "current": 0.08201075075361965,
+              "required": "<= 0.0610"
             },
             {
               "code": "vcp_volume_dryup",
               "label": "收缩期成交量萎缩",
               "passed": false,
-              "current": 1.179155078162463,
+              "current": 1.4531812718700132,
               "required": "<= 0.85x"
             },
             {
               "code": "vcp_near_high",
               "label": "价格接近箱体上沿",
-              "passed": false,
-              "current": 3.1938507933606846,
+              "passed": true,
+              "current": -0.007326772788827606,
               "required": "<= 1.00 ATR"
             },
             {
               "code": "breakout_price",
               "label": "收盘突破参考价",
               "passed": false,
-              "current": 320.20001220703125,
-              "required": ">= 349.60"
+              "current": 349.2200012207031,
+              "required": ">= 349.63"
             },
             {
               "code": "breakout_volume",
               "label": "成交量确认",
-              "passed": true,
-              "current": 1.8463364342572168,
+              "passed": false,
+              "current": 1.174484248267698,
               "required": ">= 1.40x"
             },
             {
               "code": "relative_qqq_5_positive",
               "label": "5 日相对 QQQ 强度为正",
               "passed": false,
-              "current": -0.052323061686947,
+              "current": -0.04113456644863933,
               "required": "> 0"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "market_regime",
+            "vcp_range_contract",
             "vcp_volume_dryup",
-            "vcp_near_high",
             "breakout_price",
+            "breakout_volume",
             "relative_qqq_5_positive",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 349.60320826939176,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 349.6277439662388,
             "entry_range": [
-              348.24356515066967,
-              351.8692801339286
+              348.1944937569754,
+              352.01649431501113
             ],
-            "chase_limit": 354.1353519984654,
-            "stop": 336.0067770821708,
+            "chase_limit": 354.4052446637835,
+            "stop": 335.2952418736049,
             "targets": [
-              369.99785505022317,
-              383.5942862374442
+              371.12649710518974,
+              385.4589991978237
             ],
-            "risk_per_share": 13.596431187220958,
+            "risk_per_share": 14.332502092633945,
             "model": "vcp_darvas_breakout",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 349.60320826939176,
+            "trigger_price": 349.6277439662388,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -608,39 +605,39 @@
         "note": "三种策略是条件情景，不是上涨概率，也不声称复制任何专有方法。"
       },
       "indicators": {
-        "signal_date": "2026-12-16",
-        "current_close": 320.20001220703125,
-        "current_low": 320.0799865722656,
-        "previous_high": 338.45001220703125,
-        "atr14": 9.064287458147321,
-        "sma10": 335.8739990234375,
-        "sma20": 330.1210021972656,
-        "sma50": 319.83160095214845,
-        "sma200": 324.3523504638672,
-        "sma200_slope_20": 0.28280029296877274,
-        "ema10": 332.8466428663249,
-        "ema20": 331.0449405459835,
-        "ema50": 326.55261798988977,
+        "signal_date": "2026-12-21",
+        "current_close": 349.2200012207031,
+        "current_low": 340.0,
+        "previous_high": 339.8900146484375,
+        "atr14": 9.555001395089286,
+        "sma10": 337.0279998779297,
+        "sma20": 333.3165023803711,
+        "sma50": 321.8930010986328,
+        "sma200": 324.50535064697266,
+        "sma200_slope_20": 0.27600036621095114,
+        "ema10": 336.68314381452217,
+        "ema20": 333.56204671596385,
+        "ema50": 328.1188676272526,
         "prior20_high": 349.1499938964844,
         "recent10_low": 320.0799865722656,
-        "stock_return_5": -0.07488727399692818,
-        "stock_return_20": -0.01899504229592419,
-        "qqq_return_5": -0.02256421230998118,
-        "qqq_return_20": -0.02741458167436539,
-        "relative_return_5": -0.052323061686947,
-        "relative_return_20": 0.008419539378441199,
-        "volume_ratio": 1.8463364342572168,
-        "contraction_volume_ratio": 1.179155078162463,
-        "recent_contraction_range_pct": 0.062020877008111534,
-        "prior_contraction_range_pct": 0.1174760260690851,
-        "distance_sma20_atr": -1.0945140515504082,
-        "distance_prior_high_atr": 3.1938507933606846,
-        "qqq_close": 638.9400024414062,
-        "qqq_sma20": 646.3029968261719,
-        "qqq_sma50": 681.3333996582031,
-        "qqq_sma200": 686.5129501342774,
-        "qqq_sma200_slope_20": 3.920599975586015,
-        "qqq_close_vs_sma20": -7.3629943847656705
+        "stock_return_5": 0.03197401749223605,
+        "stock_return_20": 0.1278987362832542,
+        "qqq_return_5": 0.07310858394087538,
+        "qqq_return_20": 0.11429037165288447,
+        "relative_return_5": -0.04113456644863933,
+        "relative_return_20": 0.01360836463036974,
+        "volume_ratio": 1.174484248267698,
+        "contraction_volume_ratio": 1.4531812718700132,
+        "recent_contraction_range_pct": 0.08201075075361965,
+        "prior_contraction_range_pct": 0.0762614899512872,
+        "distance_sma20_atr": 1.6644161714623602,
+        "distance_prior_high_atr": -0.007326772788827606,
+        "qqq_close": 677.989990234375,
+        "qqq_sma20": 651.8169982910156,
+        "qqq_sma50": 676.6673999023437,
+        "qqq_sma200": 687.5323004150391,
+        "qqq_sma200_slope_20": 4.471450500488345,
+        "qqq_close_vs_sma20": 26.17299194335942
       },
       "event_status": "unknown",
       "market_regime": {
@@ -692,36 +689,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 279.0,
-              "required": "> 280.17"
+              "passed": true,
+              "current": 281.5400085449219,
+              "required": "> 281.38"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 280.16750183105466,
-              "required": "> 266.05"
+              "current": 281.37750244140625,
+              "required": "> 268.86"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 266.04780181884763,
-              "required": "> 276.13"
+              "current": 268.8640020751953,
+              "required": "> 275.41"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": false,
-              "current": -4.899749908447291,
+              "current": -4.88174972534182,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
-              "passed": true,
-              "current": 0.03894381302574912,
+              "passed": false,
+              "current": -0.08391407752614466,
               "required": "> 0"
             },
             {
@@ -735,54 +732,55 @@
               "code": "breakout_price",
               "label": "收盘突破参考价",
               "passed": false,
-              "current": 279.0,
-              "required": ">= 289.13"
+              "current": 281.5400085449219,
+              "required": ">= 289.12"
             },
             {
               "code": "breakout_volume",
               "label": "成交量确认",
               "passed": false,
-              "current": 1.3833889690447432,
+              "current": 1.0213243924011044,
               "required": ">= 1.40x"
             },
             {
               "code": "relative_qqq_5_positive",
               "label": "5 日相对 QQQ 强度为正",
-              "passed": true,
-              "current": 0.010874563228632783,
+              "passed": false,
+              "current": -0.09390706994967124,
               "required": "> 0"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "sma200_rising",
+            "relative_qqq_20_positive",
             "market_regime",
             "breakout_price",
             "breakout_volume",
+            "relative_qqq_5_positive",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 289.1264693123954,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 289.12325504847934,
             "entry_range": [
-              288.3870760236468,
-              290.3587914603097
+              288.39350455147877,
+              290.3395058768136
             ],
-            "chase_limit": 291.5911136082241,
-            "stop": 281.7325364249093,
+            "chase_limit": 291.55575670514787,
+            "stop": 281.82575007847373,
             "targets": [
-              300.21736864362447,
-              307.6113015311106
+              300.0695125034878,
+              307.3670174734933
             ],
-            "risk_per_share": 7.3939328874860735,
+            "risk_per_share": 7.297504970005605,
             "model": "oneil_volume_breakout",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 289.1264693123954,
+            "trigger_price": 289.12325504847934,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -824,36 +822,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 279.0,
-              "required": "> 280.17"
+              "passed": true,
+              "current": 281.5400085449219,
+              "required": "> 281.38"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 280.16750183105466,
-              "required": "> 266.05"
+              "current": 281.37750244140625,
+              "required": "> 268.86"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 266.04780181884763,
-              "required": "> 276.13"
+              "current": 268.8640020751953,
+              "required": "> 275.41"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": false,
-              "current": -4.899749908447291,
+              "current": -4.88174972534182,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
-              "passed": true,
-              "current": 0.03894381302574912,
+              "passed": false,
+              "current": -0.08391407752614466,
               "required": "> 0"
             },
             {
@@ -867,62 +865,60 @@
               "code": "pullback_touch",
               "label": "盘中回踩 SMA20 附近",
               "passed": true,
-              "current": 277.0199890136719,
-              "required": "<= 285.77"
+              "current": 280.25,
+              "required": "<= 287.01"
             },
             {
               "code": "pullback_reclaim",
               "label": "收盘重新站上 SMA20",
-              "passed": false,
-              "current": 279.0,
-              "required": ">= 280.17"
+              "passed": true,
+              "current": 281.5400085449219,
+              "required": ">= 281.38"
             },
             {
               "code": "pullback_confirmation",
               "label": "收盘高于前一日高点",
               "passed": false,
-              "current": 279.0,
-              "required": "> 288.78"
+              "current": 281.5400085449219,
+              "required": "> 285.11"
             },
             {
               "code": "pullback_volume",
               "label": "回踩成交量不过热",
-              "passed": false,
-              "current": 1.3833889690447432,
+              "passed": true,
+              "current": 1.0213243924011044,
               "required": "<= 1.20x"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "sma200_rising",
+            "relative_qqq_20_positive",
             "market_regime",
-            "pullback_reclaim",
             "pullback_confirmation",
-            "pullback_volume",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 288.78999877929687,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 285.1199853515625,
             "entry_range": [
-              288.05060549054826,
-              290.0223209272112
+              284.3902348545619,
+              286.33623617989673
             ],
-            "chase_limit": 291.25464307512556,
-            "stop": 281.3960658918108,
+            "chase_limit": 287.552487008231,
+            "stop": 277.8224803815569,
             "targets": [
-              299.880898110526,
-              307.274830998012
+              296.0662428065709,
+              303.3637477765765
             ],
-            "risk_per_share": 7.3939328874860735,
+            "risk_per_share": 7.297504970005605,
             "model": "trend_pullback",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 288.78999877929687,
+            "trigger_price": 285.1199853515625,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -964,36 +960,36 @@
             {
               "code": "close_above_sma20",
               "label": "收盘价高于 SMA20",
-              "passed": false,
-              "current": 279.0,
-              "required": "> 280.17"
+              "passed": true,
+              "current": 281.5400085449219,
+              "required": "> 281.38"
             },
             {
               "code": "sma20_above_sma50",
               "label": "SMA20 高于 SMA50",
               "passed": true,
-              "current": 280.16750183105466,
-              "required": "> 266.05"
+              "current": 281.37750244140625,
+              "required": "> 268.86"
             },
             {
               "code": "sma50_above_sma200",
               "label": "SMA50 高于 SMA200",
               "passed": false,
-              "current": 266.04780181884763,
-              "required": "> 276.13"
+              "current": 268.8640020751953,
+              "required": "> 275.41"
             },
             {
               "code": "sma200_rising",
               "label": "SMA200 保持上升",
               "passed": false,
-              "current": -4.899749908447291,
+              "current": -4.88174972534182,
               "required": "> 0"
             },
             {
               "code": "relative_qqq_20_positive",
               "label": "20 日相对 QQQ 强度为正",
-              "passed": true,
-              "current": 0.03894381302574912,
+              "passed": false,
+              "current": -0.08391407752614466,
               "required": "> 0"
             },
             {
@@ -1007,77 +1003,78 @@
               "code": "vcp_range_contract",
               "label": "波动区间收缩",
               "passed": true,
-              "current": 0.034114904496423924,
+              "current": 0.05123732793049277,
               "required": "<= 0.0529"
             },
             {
               "code": "vcp_volume_dryup",
               "label": "收缩期成交量萎缩",
               "passed": false,
-              "current": 0.8915777243746595,
+              "current": 1.1990086057593683,
               "required": "<= 0.85x"
             },
             {
               "code": "vcp_near_high",
               "label": "价格接近箱体上沿",
               "passed": false,
-              "current": 2.004347016633198,
+              "current": 1.5087340881697977,
               "required": "<= 1.00 ATR"
             },
             {
               "code": "breakout_price",
               "label": "收盘突破参考价",
               "passed": false,
-              "current": 279.0,
-              "required": ">= 289.13"
+              "current": 281.5400085449219,
+              "required": ">= 289.12"
             },
             {
               "code": "breakout_volume",
               "label": "成交量确认",
               "passed": false,
-              "current": 1.3833889690447432,
+              "current": 1.0213243924011044,
               "required": ">= 1.40x"
             },
             {
               "code": "relative_qqq_5_positive",
               "label": "5 日相对 QQQ 强度为正",
-              "passed": true,
-              "current": 0.010874563228632783,
+              "passed": false,
+              "current": -0.09390706994967124,
               "required": "> 0"
             }
           ],
           "missing_conditions": [
-            "close_above_sma20",
             "sma50_above_sma200",
             "sma200_rising",
+            "relative_qqq_20_positive",
             "market_regime",
             "vcp_volume_dryup",
             "vcp_near_high",
             "breakout_price",
             "breakout_volume",
+            "relative_qqq_5_positive",
             "qqq_market_state_blocked"
           ],
           "entry_plan": {
-            "signal_date": "2026-12-16",
-            "earliest_execution_date": "2026-12-17",
-            "entry_reference": 289.1264693123954,
+            "signal_date": "2026-12-21",
+            "earliest_execution_date": "2026-12-22",
+            "entry_reference": 289.12325504847934,
             "entry_range": [
-              288.3870760236468,
-              290.3587914603097
+              288.39350455147877,
+              290.3395058768136
             ],
-            "chase_limit": 291.5911136082241,
-            "stop": 281.7325364249093,
+            "chase_limit": 291.55575670514787,
+            "stop": 281.82575007847373,
             "targets": [
-              300.21736864362447,
-              307.6113015311106
+              300.0695125034878,
+              307.3670174734933
             ],
-            "risk_per_share": 7.3939328874860735,
+            "risk_per_share": 7.297504970005605,
             "model": "vcp_darvas_breakout",
             "holding_window_days": [
               1,
               20
             ],
-            "trigger_price": 289.1264693123954,
+            "trigger_price": 289.12325504847934,
             "prediction_calibrated": false,
             "directional_hypothesis": "仅当全部条件触发后观察上行延续；未触发时不作方向预测",
             "exit_rules": {
@@ -1151,39 +1148,39 @@
         "note": "三种策略是条件情景，不是上涨概率，也不声称复制任何专有方法。"
       },
       "indicators": {
-        "signal_date": "2026-12-16",
-        "current_close": 279.0,
-        "current_low": 277.0199890136719,
-        "previous_high": 288.7799987792969,
-        "atr14": 4.929288591657366,
-        "sma10": 283.16900024414065,
-        "sma20": 280.16750183105466,
-        "sma50": 266.04780181884763,
-        "sma200": 276.13010078430176,
-        "sma200_slope_20": -4.899749908447291,
-        "ema10": 282.10258877192365,
-        "ema20": 279.5694070516346,
-        "ema50": 271.1777429447554,
+        "signal_date": "2026-12-21",
+        "current_close": 281.5400085449219,
+        "current_low": 280.25,
+        "previous_high": 285.1099853515625,
+        "atr14": 4.865003313337054,
+        "sma10": 282.5799987792969,
+        "sma20": 281.37750244140625,
+        "sma50": 268.8640020751953,
+        "sma200": 275.41295082092284,
+        "sma200_slope_20": -4.88174972534182,
+        "ema10": 281.7794359914171,
+        "ema20": 280.0268448424903,
+        "ema50": 272.3222566263922,
         "prior20_high": 288.8800048828125,
-        "recent10_low": 275.30999755859375,
-        "stock_return_5": -0.011689649081348397,
-        "stock_return_20": 0.011529231351383729,
-        "qqq_return_5": -0.02256421230998118,
-        "qqq_return_20": -0.02741458167436539,
-        "relative_return_5": 0.010874563228632783,
-        "relative_return_20": 0.03894381302574912,
-        "volume_ratio": 1.3833889690447432,
-        "contraction_volume_ratio": 0.8915777243746595,
-        "recent_contraction_range_pct": 0.034114904496423924,
+        "recent10_low": 274.79998779296875,
+        "stock_return_5": -0.020798486008795858,
+        "stock_return_20": 0.03037629412673981,
+        "qqq_return_5": 0.07310858394087538,
+        "qqq_return_20": 0.11429037165288447,
+        "relative_return_5": -0.09390706994967124,
+        "relative_return_20": -0.08391407752614466,
+        "volume_ratio": 1.0213243924011044,
+        "contraction_volume_ratio": 1.1990086057593683,
+        "recent_contraction_range_pct": 0.05123732793049277,
         "prior_contraction_range_pct": 0.06609553730295474,
-        "distance_sma20_atr": -0.23684996513099624,
-        "distance_prior_high_atr": 2.004347016633198,
-        "qqq_close": 638.9400024414062,
-        "qqq_sma20": 646.3029968261719,
-        "qqq_sma50": 681.3333996582031,
-        "qqq_sma200": 686.5129501342774,
-        "qqq_sma200_slope_20": 3.920599975586015,
-        "qqq_close_vs_sma20": -7.3629943847656705
+        "distance_sma20_atr": 0.033403081775941715,
+        "distance_prior_high_atr": 1.5087340881697977,
+        "qqq_close": 677.989990234375,
+        "qqq_sma20": 651.8169982910156,
+        "qqq_sma50": 676.6673999023437,
+        "qqq_sma200": 687.5323004150391,
+        "qqq_sma200_slope_20": 4.471450500488345,
+        "qqq_close_vs_sma20": 26.17299194335942
       },
       "event_status": "unknown",
       "market_regime": {
