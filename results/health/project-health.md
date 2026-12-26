@@ -1,22 +1,23 @@
 # Project Health
 
 - Status: **WARNING**
-- Generated: `2026-12-25T19:27:57.322908+00:00`
+- Generated: `2026-12-26T18:24:28.888521+00:00`
 - Scope: operational data and workflow health only; this is not strategy validation or trading approval.
 
 ## Issues
 
+- `workflow_historical_update_failure`
 - `workflow_idea_engine_update_failure`
 
 ## Historical Coverage
 
-- QQQ: 290 rows; latest `2026-12-18`; lag `7` days
-- SPY: 290 rows; latest `2026-12-18`; lag `7` days
+- QQQ: 291 rows; latest `2026-12-24`; lag `2` days
+- SPY: 291 rows; latest `2026-12-24`; lag `2` days
 
 ## Workflows
 
 - market_update: `completed` / `success`
-- historical_update: `completed` / `success`
+- historical_update: `completed` / `failure`
 - quality_checks: `completed` / `success`
 - pages_smoke: `completed` / `success`
 - shadow_update: `completed` / `success`
@@ -53,8 +54,8 @@
 ## Research Pipeline
 
 - DCA-L2 v2 valid: `True`
-- Schedule events: `289`
-- Executed trades: `5202`
+- Schedule events: `290`
+- Executed trades: `5220`
 - Scope: `research_only`
 
 ## Idea Engine
