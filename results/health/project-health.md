@@ -1,7 +1,7 @@
 # Project Health
 
 - Status: **WARNING**
-- Generated: `2026-12-27T18:35:29.184307+00:00`
+- Generated: `2026-12-28T23:31:33.320652+00:00`
 - Scope: operational data and workflow health only; this is not strategy validation or trading approval.
 
 ## Issues
@@ -11,8 +11,8 @@
 
 ## Historical Coverage
 
-- QQQ: 291 rows; latest `2026-12-24`; lag `3` days
-- SPY: 291 rows; latest `2026-12-24`; lag `3` days
+- QQQ: 291 rows; latest `2026-12-24`; lag `4` days
+- SPY: 291 rows; latest `2026-12-24`; lag `4` days
 
 ## Workflows
 
