@@ -1,19 +1,19 @@
 # Shadow Monthly Review Summary
 
-Generated: `2026-12-02T11:48:40.392740+00:00`
+Generated: `2027-01-01T20:52:19.247345+00:00`
 
 This report is research-only. It does not rerun observations, fetch prices, archive snapshots, promote symbols, trade, or change live/default behavior.
 
 ## Observation Readiness
 
-- Latest observation timestamp: `2026-12-02T11:48:40.205822+00:00`
-- Observation runs available: `7`
+- Latest observation timestamp: `2027-01-01T20:52:19.006367+00:00`
+- Observation runs available: `8`
 - Minimum observation runs required: `8`
 - Minimum calendar weeks required: `8`
-- Calendar weeks available: `23.7143`
-- Unique observation date count: `6`
-- Calendar span days: `166`
-- Calendar span weeks: `23.7143`
+- Calendar weeks available: `28.0`
+- Unique observation date count: `7`
+- Calendar span days: `196`
+- Calendar span weeks: `28.0`
 - Calendar requirement met: `True`
 - Same-day run warning: `True`
 - Cadence status: `same_day_validation_runs_detected`
@@ -21,13 +21,13 @@ This report is research-only. It does not rerun observations, fetch prices, arch
 
 ## Governance
 
-- `not_enough_observation_history`: `12`
+- `not_enough_mature_outcomes`: `12`
 
 ## Archive Integrity
 
 - Archive validation status: `valid`
-- Archived observation count: `7`
-- Unique observation timestamp count: `7`
+- Archived observation count: `8`
+- Unique observation timestamp count: `8`
 - Duplicate timestamp count: `0`
 - Missing archive file count: `0`
 
@@ -39,7 +39,7 @@ This report is research-only. It does not rerun observations, fetch prices, arch
 
 ## Blockers
 
-- `not_enough_observation_runs, same_day_validation_runs_detected, too_soon_observation_runs`
+- `same_day_validation_runs_detected, too_soon_observation_runs`
 
 ## Next Required Action
 

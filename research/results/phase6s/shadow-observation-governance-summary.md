@@ -4,16 +4,16 @@ Shadow observation is research-only. No live promotion is allowed from this repo
 
 ## Governance Gates
 
-- Observation runs available: `7`
-- Unique observation timestamp count: `7`
-- Unique observation date count: `6`
-- Archived observation snapshots: `6`
+- Observation runs available: `8`
+- Unique observation timestamp count: `8`
+- Unique observation date count: `7`
+- Archived observation snapshots: `7`
 - Latest snapshot already archived: `False`
 - Minimum required runs before human review: `8`
-- Calendar span days: `166`
-- Calendar weeks available: `23.71`
+- Calendar span days: `196`
+- Calendar weeks available: `28.0`
 - Minimum required calendar weeks: `8`
-- Minimum run count met: `False`
+- Minimum run count met: `True`
 - Minimum calendar weeks met: `True`
 - Same-day run count: `1`
 - Too-soon run count: `1`
@@ -30,7 +30,7 @@ Shadow observation is research-only. No live promotion is allowed from this repo
 
 ## Candidate Review Status Counts
 
-- `not_enough_observation_history`: `12`
+- `not_enough_mature_outcomes`: `12`
 
 ## Interpretation
 
